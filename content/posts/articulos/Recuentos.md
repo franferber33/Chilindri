@@ -1,5 +1,5 @@
 +++  
-date = 2026-11-30
+date = 2026-11-29
 title = 'Recuentos'  
 tags = ["Política"]  
 description = "¿Ahora dudamos?"  
