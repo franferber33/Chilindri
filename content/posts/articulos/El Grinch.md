@@ -12,7 +12,7 @@ Cuando era pequeño, no había Grinch en Navidad.
 
 Ni falta que hacía.
 
-Ahora ha aparecido, de improvisto, junto a mi puerta.
+Ahora ha aparecido, de improviso, junto a mi puerta.
 
 Algo querrá decir, me pregunto en voz baja mientras en voz alta despliego mi habitual retahíla de improperios que solamente tienen eco unos segundos, ahogados por las femeninas risas.
 
