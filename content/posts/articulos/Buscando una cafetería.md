@@ -1,7 +1,7 @@
 +++  
 date = 2026-12-08
 title = 'Buscando una cafetería'  
-tags = ["Modernidad"]  
+tags = ["Modernidad","Verdad"]  
 description = "Nuestro mundo"  
 draft = false
 featured_image = 'cafe.jpg'  
@@ -18,7 +18,7 @@ La madre mira al padre y pregunta: ¿qué haces ahí con el móvil?
 
 El hombre, sin mirar hacia arriba, responde: busco una cafetería.
 
-Y la mujer, sin alzar demasiado la voz, sin tono de de enfado, consciente de que esta vez le ha tocado a él, pero la próxima puede ser al contrario, le responde: mira, ahí tienes una.
+Y la mujer, sin alzar demasiado la voz, sin tono de enfado, consciente de que esta vez le ha tocado a él, pero la próxima puede ser al contrario, le responde: mira, ahí tienes una.
 
 A menos de 5 metros, a la derecha del hombre, una cafetería se levanta imponente, con sus mesas en la calle y sus amplios ventanales. Por nombre, el Paraíso del café, Cafetería.
 
